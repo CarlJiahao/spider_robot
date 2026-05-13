@@ -1,0 +1,18 @@
+/* 机器人尺寸参数 ---------------------------------------------------------*/
+// 机器人腿部结构尺寸参数
+const float length_a = 55;      // 机器人大腿
+const float length_b = 77.5;    // 机器人小腿
+const float length_c = 27.5;    // 机器人胯长
+const float length_side = 71;   // 机器人侧面边长（可能为机器人身体宽度或长度相关参数）
+const float z_absolute = -28;   // 机器人绝对Z轴高度基准值（用于定位和运动计算）
+
+/* 移动相关常量 -----------------------------------------------------------*/
+// 定义机器人运动时的Z轴位置参数
+const float z_default = -50, z_up = -30, z_boot = z_absolute;
+// 定义机器人运动时的X轴位置参数
+const float x_default = 62, x_offset = 0;
+// Y轴默认值设置为与X轴默认值相同
+const float y_default = 62;
+// 定义机器人运动时的X，Y轴起始位置和步进距离
+const float x_start = 0, x_step = 40;
+const float y_start = 0, y_step = 40;
