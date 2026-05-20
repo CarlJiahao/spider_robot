@@ -13,8 +13,7 @@
 spider_robot/
 ├── Core/ # STM32 核心代码
 ├── Drivers/ # 外设驱动
-├── Middlewares/ # 中间件（如 FreeRTOS、姿态滤波）
-├── Gait/ # 步态规划算法
+├── Middlewares/ # 中间件（如姿态滤波）
 ├── Sensor/ # 传感器驱动（MPU6050）
 ├── Keil_Project/ # Keil 工程文件
 └── README.md # 项目说明
